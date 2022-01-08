@@ -10,7 +10,7 @@ GIFT 프로젝트 wiki 문서입니다.
 | <img src="https://avatars.githubusercontent.com/congaweb" width="100"> | <img src="https://avatars.githubusercontent.com/jkpark104" width="100"> | <img src="https://avatars.githubusercontent.com/sosoYim" width="100"> |
 
 # 컨벤션
-- 원활한 협업을 위해 공통의 룰을 정의하고, 공유했습니다.
+- 원활한 협업을 위해 공통의 룰을 정의하고, 공유합니다.
 - 자세한 컨벤션은 [여기서](https://github.com/team-GIFT/gift/wiki/Convention) 확인 할 수 있습니다.
 
 # 데일리 스크럼
