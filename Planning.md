@@ -13,7 +13,7 @@
 <img src="https://user-images.githubusercontent.com/68635263/148637950-9fdf4102-2753-43f8-af37-ce61bdca1963.jpg" width=800 alt="Desktop Detail page" />
 
 ### Search
-<img src="https://user-images.githubusercontent.com/68635263/148637951-b7271b32-b8ea-4b20-a0ee-2b3db9aeced2.jpg" width=800 alt="Desktop Search Default" />
+<img src="https://user-images.githubusercontent.com/68635263/148715873-43b35a7b-7816-44e8-ac88-251bed8a7796.jpg" width=800 alt="Desktop Search Default" />
 
 ### Search no-result
 <img src="https://user-images.githubusercontent.com/68635263/148637952-4620dbbc-4f63-414a-b83d-5206914a914f.jpg" width=800 alt="Desktop Search no-result" />
