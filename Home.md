@@ -10,9 +10,18 @@ GIFT 프로젝트 wiki 문서입니다.
 | <img src="https://avatars.githubusercontent.com/congaweb" width="100"> | <img src="https://avatars.githubusercontent.com/jkpark104" width="100"> | <img src="https://avatars.githubusercontent.com/sosoYim" width="100"> |
 
 # 컨벤션
+
 - 원활한 협업을 위해 공통의 룰을 정의하고, 공유합니다.
 - 자세한 컨벤션은 [여기서](https://github.com/team-GIFT/gift/wiki/Convention) 확인 할 수 있습니다.
 
 # 데일리 스크럼
 
 - 매일 오전 데일리 스크럼 및 회의 일지를 작성합니다.
+- PR에 대한 코드 리뷰를 진행합니다.
+
+| |월|화|수|목|금|
+|------|---|---|---|---|---|
+|week1| | |기획|기획|기획|
+|week2|기획|dalily|dalily|dalily|dalily|
+|week3|dalily|dalily|dalily|dalily|dalily|
+|week4|dalily|dalily|dalily|dalily|발표|
