@@ -22,6 +22,6 @@ GIFT 프로젝트 wiki 문서입니다.
 | |월|화|수|목|금|
 |------|---|---|---|---|---|
 |week1| | |기획|기획|기획|
-|week2|기획|dalily|dalily|dalily|dalily|
+|week2|기획|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint2%5D-Daily-Scrum1)|dalily|dalily|dalily|
 |week3|dalily|dalily|dalily|dalily|dalily|
 |week4|dalily|dalily|dalily|dalily|발표|
