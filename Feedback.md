@@ -7,7 +7,7 @@
 
 - Usecase 수정 : 로그인을 하기 위한 기능으로 회원가입이 있으므로, 로그인 -> 회원가입으로 extend 하는 것으로 수정 필요.
 
-- 발표 시, 라이브 시연의 경우 시연 시나오리오를 구체적으로 구성하여 잘 통제된 상황에서 시연해야 한다. (의도치않은 화면을 보여주게 될 수 있음)
+- 발표 시, 라이브 시연의 경우 시연 시나리오를 구체적으로 구성하여 잘 통제된 상황에서 시연해야 한다. (의도치않은 화면을 보여주게 될 수 있음)
 
 - 라이브 시연과 관련하여 부적절한 광고를 차단하기 위해 add block 익스텐션을 설치하거나, brave와 같은 브라우저를 사용 할 수 있다.
 
@@ -42,7 +42,7 @@
   - 리액트는 focusin, focusout 이벤트가 없기 때문에 Ref로 current target과 relate target을 비교하여 구분한다.
 
 - styled-components 관련
-  - transient props : 비교준 속성 사용시 $를 사용하여 DOM 요소에 표시되지 않도록 한다.
+  - transient props : 비표준 속성 사용시 $를 사용하여 DOM 요소에 표시되지 않도록 한다.
   - [transient props 공식 문서](https://styled-components.com/docs/api#transient-props)
 
 - svg sprite 관련
