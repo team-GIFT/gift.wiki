@@ -50,7 +50,7 @@
   - [sprite bot](https://awesomeopensource.com/project/thomasjbradley/spritebot?...)
   - [svg sprite generator](https://svgsprite.com/tools/svg-sprite-generator/)
   - svg sprite를 만들어서 정적 파일(index.html)에 직접 넣고 id 값으로 접근하여 사용하거나, useMemo를 활용하여 최초 사용될 때 한번 붙이는 방식으로 캐싱하여 사용 할 수 있음
-  - 적적 파일에 직접 넣고 사용 할 경우, 스토리북에 관련 html 추가해주어야 함 (로딩 스피너와 같은 원리)
+  - 정적 파일에 직접 넣고 사용 할 경우, 스토리북에 관련 html 추가해주어야 함 (로딩 스피너와 같은 원리)
 
 - 반응형으로 작업 시 GNB의 구조가 달라지는 것에 대한 부분
   - 사용자 경험을 증대시키는 방향으로 개선 할 수 있음
