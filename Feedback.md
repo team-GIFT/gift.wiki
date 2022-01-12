@@ -83,5 +83,5 @@
 - release는 sprint 단위로 해야 함 
 
 - seo를 위한 robot.txt sitemap 설정하기 
-- [Robots.txt 파일 만들기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/robots/create-robots-txt?hl=ko) 
-- [사이트맵 알아보기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/sitemaps/overview?hl=ko)
+    - [Robots.txt 파일 만들기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/robots/create-robots-txt?hl=ko) 
+    - [사이트맵 알아보기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/sitemaps/overview?hl=ko)
