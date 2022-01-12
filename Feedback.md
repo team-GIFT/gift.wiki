@@ -61,3 +61,23 @@
   - 캡션은 권장일 뿐 강제사항은 아님. 더구나 사용자가 직접 올리는 항목에 대해서는 접근성 체크 항목으로 들어가지 않음.
 
 - 애니메이션 사용 할 경우 [Framer Motion](https://www.framer.com/motion/)과 같은 라이브러리 사용 가능
+
+
+## 2022.01.12 / 최우영 강사님 트러블 슈팅
+- Sprint 단위의 모든 backlog를 주 52시간 계획에 맞춰 구성해야 함
+
+- Issue_Template Assignee 없애고 issue에 대해 어떤 것인지, 어떤 의미인지 구체적인 리스트를 추가해야 함
+
+- 중간에 commit이 필요할 때, git stash 사용
+
+- upstream | origin의 commit을 merge할 때는 `feature branch`로 직접 하기 보다는 `feature finish` 때 하는 것이 좋음 ( 필요하면 rebase 사용 )
+
+- 이전 issue에 대한 수정 사항이 생기면 예전 pull request를 reopen하거나 issue 해결을 위한 branch를 생성해서 해결 해야 함
+
+- directory, naming, syntax에 대한 convention을 추가해야 함 
+
+- 컴포넌트를 commit 할 때, 파일 단위보다는 동작 or 작업의 진행 단위로 해야 함
+
+- response 404 페이지를 구현해야 함
+
+- release는 sprint 단위로 해야 함 
