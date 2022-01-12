@@ -50,8 +50,17 @@ test: 테스트 코드 추가
 해당 구문이 commit에 들어가면 github이 자동으로 인식해 이슈를 종료합니다.
 </div>
 </details>
-    
-    
+        
 ---
 
 [좋은 git 커밋 메시지를 작성하기 위한 8가지 약속](https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/)
+
+<br>
+
+<br>
+# Component Convention
+
+## styled-components `transient props` setting
+- 비표준 사용자 속성을 사용하여 스타일링 할 경우 `transient props`를 사용하여 DOM에 렌더링 되지 않게 한다.
+- ex) $draggable="red"
+- [transient props 공식 문서](https://styled-components.com/docs/api#transient-props)
