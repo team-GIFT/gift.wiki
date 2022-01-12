@@ -55,9 +55,8 @@ test: 테스트 코드 추가
 
 [좋은 git 커밋 메시지를 작성하기 위한 8가지 약속](https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/)
 
-<br>
+<br />
 
-<br>
 # Component Convention
 
 ## styled-components `transient props` setting
