@@ -85,3 +85,4 @@
 - seo를 위한 robot.txt sitemap 설정하기 
     - [Robots.txt 파일 만들기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/robots/create-robots-txt?hl=ko) 
     - [사이트맵 알아보기[Google 검색 센터]](https://developers.google.com/search/docs/advanced/sitemaps/overview?hl=ko)
+    - [리액트 웹사이트 사이트맵 만들기](https://ujeon.medium.com/react-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%82%AC%EC%9D%B4%ED%8A%B8%EB%A7%B5-%EB%A7%8C%EB%93%A4%EA%B8%B0-1116ff8b6c2a)
