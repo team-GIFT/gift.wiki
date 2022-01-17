@@ -31,6 +31,7 @@ docs: 문서 수정
 refactor: 코드 리펙토링
 config: 패키지 매니저 등 빌드 관련 설정 수정
 test: 테스트 코드 추가
+delete: 파일 삭제
 ```
 
 ### Issue #num
