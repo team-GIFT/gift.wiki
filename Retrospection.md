@@ -32,10 +32,9 @@
 
 ## learned
 
-- Redux
+- Redux (RTK)
 - Route
 - CBD
-- RTK
 
 ## lacked
 
