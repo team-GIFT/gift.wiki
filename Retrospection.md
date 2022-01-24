@@ -35,6 +35,7 @@
 - Redux
 - Route
 - CBD
+- RTK
 
 ## lacked
 
