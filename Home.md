@@ -24,4 +24,4 @@ GIFT 프로젝트 wiki 문서입니다.
 |week1| | |기획|기획|기획|
 |week2|기획|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint2%5D-Daily-Scrum1)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint2%5D-Daily-Scrum2)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint2%5D-Daily-Scrum3)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint2%5D-Daily-Scrum4)|
 |week3|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint3%5D-Daily-Scrum5)|[dalily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint3%5D-Daily-Scrum6)|[dalily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint3%5D-Daily-Scrum7)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint3%5D-Daily-Scrum8)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint3%5D-Daily-Scrum9)|
-|week4|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint4%5D-Daily-Scrum10)|dalily|dalily|dalily|발표|
+|week4|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint4%5D-Daily-Scrum10)|[daily scrum](https://github.com/team-GIFT/gift/wiki/%5BSprint4%5D-Daily-Scrum11)|dalily|dalily|발표|
